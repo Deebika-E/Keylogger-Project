@@ -1,0 +1,35 @@
+ddeeccrppyy [Key.backspace]  [Key.backspace] ttt [Key.shift_r]  [Key.shift_r] __lllooogggss..pppy
+
+
+rreeeqqquuuiirreemeenttss..ttxxttt
+
+
+ [Key.ctrl_l]  [Key.ctrl_l]  [Key.caps_lock]  [Key.caps_lock] rreeaaadddmmeee [Key.caps_lock]  [Key.caps_lock]  [Key.caps_lock] ...mdd
+
+ [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l] \x16\x16 [Key.ctrl_l] \x16\x16 [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l] \x13\x13 [Key.ctrl_l]  [Key.ctrl_l] \x16\x16\x16 [Key.left]  [Key.left]  [Key.left]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.ctrl_l]  [Key.ctrl_l] \x16
+ [Key.up]  [Key.up]  [Key.up]  [Key.up]  [Key.up]  [Key.up]  [Key.up]  [Key.up]  [Key.up]  [Key.up]  [Key.up]  [Key.up]  [Key.down]  [Key.down]  [Key.down]  [Key.down]  [Key.down]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace] keeeyylllogggggerrr..ppyy
+
+dddeeeeebbbiiikkkaaa  eee
+
+ [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l] \x16\x16
+
+ [Key.ctrl_l] \x16\x16\x16 [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.left]  [Key.backspace]  [Key.backspace]  [Key.backspace] 
+
+ [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l] \x01\x01\x01 [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l] \x01\x01\x01 [Key.ctrl_l]  [Key.ctrl_l]  [Key.shift]  [Key.shift]  [Key.shift] \x03\x03\x03 [Key.ctrl_l]  [Key.ctrl_l]  [Key.shift]  [Key.shift]  [Key.shift]  [Key.shift]  [Key.shift] \x16\x16\x16
+
+
+ [Key.ctrl_l] \x01\x01\x16\x16 [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l]  [Key.ctrl_l] \x13\x13\x13 [Key.up]  [Key.up]  [Key.up]  [Key.up]  [Key.up]  [Key.up]  [Key.up]  [Key.up]  [Key.up]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace]  [Key.backspace] eeexpplainn  ttthheee  ffullll  pprrojeecctt
+ [Key.ctrl_l] gggiive  ssoomm  reeall  wooorrllss [Key.backspace]  [Key.backspace] dd ssccennnarriio
+
+ [Key.ctrl_l]  [Key.ctrl_l] \x03 [Key.ctrl_l]  [Key.ctrl_l] \x16\x16 [Key.shift_r]  [Key.shift_r] 
+
+
+
+
+ittss  illeeggaatt [Key.backspace] lll  hhhaacckkiinngg
+
+
+ [Key.alt_l]  [Key.f4]  [Key.f4]  [Key.down]  [Key.down]  [Key.down]  [Key.down]  [Key.down]  [Key.shift_r]  [Key.shift_r]  [Key.shift_r]  [Key.shift_r]  [Key.shift_r]  [Key.shift_r]  [Key.shift_r]  [Key.up]  [Key.up]  [Key.up]  [Key.up] 
+
+ [Key.backspace]  [Key.shift] FF [Key.backspace]  [Key.backspace]  [Key.shift] FFaacccebbooook [Key.shift_r] _cclonnnee
+ffaa
